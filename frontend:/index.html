@@ -1,0 +1,205 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2685.1">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; -webkit-text-stroke: #000000}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; -webkit-text-stroke: #000000; min-height: 14.0px}
+    span.s1 {font-kerning: none}
+  </style>
+</head>
+<body>
+<p class="p1"><span class="s1">&lt;!DOCTYPE html&gt;</span></p>
+<p class="p1"><span class="s1">&lt;html lang="en"&gt;</span></p>
+<p class="p1"><span class="s1">&lt;head&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;meta charset="UTF-8" /&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;title&gt;AI Resume Screener&lt;/title&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;style&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>body {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>font-family: Arial, Helvetica, sans-serif;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>background: #f4f6f8;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>margin: 40px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.container {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>max-width: 800px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>background: #ffffff;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>padding: 25px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>border-radius: 12px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>box-shadow: 0 4px 10px rgba(0,0,0,0.08);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>h2 {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>margin-top: 0;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>input[type="file"] {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>margin: 15px 0;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>button {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>padding: 10px 16px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>font-size: 14px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>cursor: pointer;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>border-radius: 6px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>border: none;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>background: #0073e6;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>color: white;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>button:hover {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>background: #005bb5;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.status {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>margin-top: 15px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>font-size: 14px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>color: #555;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>pre {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>margin-top: 20px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>background: #f7f7f7;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>padding: 15px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>border-radius: 8px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>overflow-x: auto;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;/style&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/head&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;body&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;div class="container"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;h2&gt;AI Resume Screener&lt;/h2&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;p&gt;Upload a PDF resume and receive an automatic analysis.&lt;/p&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;input type="file" id="fileInput" accept=".pdf" /&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;br /&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;button onclick="uploadResume()"&gt;Upload &amp; Analyze&lt;/button&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;div class="status" id="status"&gt;&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;pre id="output"&gt;&lt;/pre&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;script&gt;</span></p>
+<p class="p1"><span class="s1">/*</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space"> </span>IMPORTANT:</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space"> </span>Replace this with YOUR deployed API Gateway base URL (including /prod)</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space"> </span>Example:</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space"> </span>https://xxxx.execute-api.eu-central-1.amazonaws.com/prod</span></p>
+<p class="p1"><span class="s1">*/</span></p>
+<p class="p1"><span class="s1">const API_BASE =</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>"https://z882o06o5g.execute-api.eu-central-1.amazonaws.com/prod";</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">async function uploadResume() {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>const fileInput = document.getElementById("fileInput");</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>const statusEl = document.getElementById("status");</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>const outputEl = document.getElementById("output");</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>outputEl.textContent = "";</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>if (!fileInput.files.length) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>alert("Please select a PDF file.");</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>return;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>const file = fileInput.files[0];</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>statusEl.textContent = "Requesting upload link...";</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>// 1) Request presigned upload URL</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>let presignResponse, presignData;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>try {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>presignResponse = await fetch(API_BASE + "/presign", {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>method: "POST",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>headers: { "Content-Type": "application/json" },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>body: JSON.stringify({ fileName: file.name })</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>});</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>presignData = await presignResponse.json();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>} catch (err) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>statusEl.textContent = "Error calling presign API.";</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>outputEl.textContent = err.toString();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>return;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>if (!presignResponse.ok) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>statusEl.textContent = "Failed to get upload link.";</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>outputEl.textContent = JSON.stringify(presignData, null, 2);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>return;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>const resumeId = presignData.resumeId;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>const uploadUrl = presignData.uploadUrl;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>statusEl.textContent = "Uploading resume to S3...";</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>// 2) Upload PDF directly to S3</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>try {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>const uploadRes = await fetch(uploadUrl, {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>method: "PUT",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>headers: { "Content-Type": "application/pdf" },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>body: file</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>});</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>if (!uploadRes.ok) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>statusEl.textContent = "Upload failed.";</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>outputEl.textContent =</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>"S3 upload failed: " + uploadRes.statusText;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>return;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>} catch (err) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>statusEl.textContent = "Upload error.";</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>outputEl.textContent = err.toString();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>return;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>statusEl.textContent =</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>"Upload successful. Analyzing resume...";</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>// 3) Poll for analysis result</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>pollForResult(resumeId);</span></p>
+<p class="p1"><span class="s1">}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">async function pollForResult(resumeId) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>const statusEl = document.getElementById("status");</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>const outputEl = document.getElementById("output");</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>for (let attempt = 1; attempt &lt;= 60; attempt++) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>try {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>const res = await fetch(</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>API_BASE + "/result?resumeId=" +</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>encodeURIComponent(resumeId)</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>const data = await res.json();</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>if (data.status === "DONE") {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>statusEl.textContent = "Analysis completed.";</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>outputEl.textContent =</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>JSON.stringify(data.result, null, 2);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>return;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>statusEl.textContent =</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>"Processing resume (" + attempt + "/60)...";</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>} catch (err) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>statusEl.textContent = "Error retrieving result.";</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>outputEl.textContent = err.toString();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>return;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>await new Promise(r =&gt; setTimeout(r, 2000));</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>statusEl.textContent =</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>"Timed out. Please check DynamoDB for results.";</span></p>
+<p class="p1"><span class="s1">}</span></p>
+<p class="p1"><span class="s1">&lt;/script&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;/body&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/html&gt;</span></p>
+<p class="p1"><span class="s1">x</span></p>
+</body>
+</html>
